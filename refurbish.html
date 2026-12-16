@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gambit - Refurbishing Program</title>
+  <meta name="description" content="Learn which clothing and accessories Gambit accepts and how to prepare a parcel for the refurbishing program." />
+  <link rel="icon" type="image/png" href="./Media/Logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-lockup" aria-label="Gambit Home">
+        <img src="./Media/Logo.png" alt="Gambit Logo" class="brand-logo" />
+        <span class="brand-wordmark">GAMBIT</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./brands.html" class="nav-link">Brands</a>
+        <a href="./catalog.html" class="nav-link">Catalog</a>
+        <a href="./refurbish.html" class="nav-link active">Sell to Gambit</a>
+        <a href="./about.html" class="nav-link">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-toggle-btn" aria-label="Toggle product search" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn saved-btn" id="saved-open-btn" aria-label="Open saved items">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count" id="saved-count">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-drawer" id="search-drawer" hidden>
+      <form class="container search-drawer-inner" id="header-search-form">
+        <input type="search" id="header-search-input" class="search-input" placeholder="Search clothing, brands, or refurbished items..." aria-label="Search clothing" />
+        <button type="submit" class="btn btn-primary btn-sm">Search</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="search-clear-btn">Clear</button>
+      </form>
+    </div>
+  </header>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" hidden>
+    <div class="mobile-nav-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div class="mobile-nav-header">
+        <span class="brand-wordmark">GAMBIT</span>
+        <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="./index.html" class="mobile-nav-link">Home</a>
+        <a href="./brands.html" class="mobile-nav-link">Brands</a>
+        <a href="./catalog.html" class="mobile-nav-link">Catalog</a>
+        <a href="./refurbish.html" class="mobile-nav-link">Sell to Gambit</a>
+        <a href="./about.html" class="mobile-nav-link">About</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <p class="muted-text">Curated Fashion Store</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">The Gambit Refurbishing Program</h1>
+        <p class="page-subtitle">
+          Give well-loved clothing and accessories another life. Send us authentic, wearable pieces for inspection and possible resale through Gambit.
+        </p>
+        <div class="hero-actions program-actions">
+          <a href="./send-items.html" class="btn btn-primary">Start the sending process</a>
+          <a href="#accepted-items" class="btn btn-outline">Check accepted items</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="accepted-items">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">What we accept</h2>
+            <p class="section-desc">Items must be authentic, clean, and in wearable condition.</p>
+          </div>
+        </div>
+        <div class="eligibility-columns">
+          <article class="eligibility-card">
+            <h3 class="pillar-title">Accepted</h3>
+            <ul class="eligibility-list">
+              <li>Authentic clothing from brands featured in the Gambit catalog.</li>
+              <li>Shirts, tees, trousers, knitwear, dresses, coats, and jackets.</li>
+              <li>Wearable shoes, sneakers, bags, belts, scarves, and other durable fashion accessories.</li>
+              <li>Clean pieces in good wearable shape. Light signs of use are fine.</li>
+            </ul>
+          </article>
+          <article class="eligibility-card eligibility-card-reject">
+            <h3 class="pillar-title">We cannot accept</h3>
+            <ul class="eligibility-list">
+              <li>Counterfeit or unauthentic items.</li>
+              <li>Torn, ripped, destroyed, or structurally damaged pieces.</li>
+              <li>Items with heavy stains, mold, strong odors, or missing essential parts.</li>
+              <li>Underwear, socks, swimwear, or other intimate garments.</li>
+              <li>Beauty products, cosmetics, and opened fragrances.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="program-note">Every item is reviewed for authenticity, condition, and suitability. Sending an item does not guarantee that it will be accepted or listed.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="program-example">
+          <div class="program-example-media">
+            <img
+              src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/151671f3-74e9-409e-86f0-d5a62055996c/AIR+JORDAN+1+MID.png"
+              alt="Air Jordan 1 Mid sneaker used as a pricing example"
+              class="program-example-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="program-example-content">
+            <h2 class="section-title">A worn pair of Air Jordan 1s</h2>
+            <p class="about-paragraph">Imagine an authentic, complete pair with moderate wear, clean uppers, and soles still firmly attached.</p>
+            <dl class="program-price-list">
+              <div>
+                <dt>Original retail price</dt>
+                <dd><span data-price-eur="139.99" data-decimals="2"></span></dd>
+              </div>
+              <div>
+                <dt>Typical private-market asking range for a used pair</dt>
+                <dd><span data-price-range-eur="30,40"></span></dd>
+              </div>
+              <div class="program-price-offer">
+                <dt>Example Gambit offer after inspection</dt>
+                <dd><span data-price-eur="50"></span></dd>
+              </div>
+            </dl>
+            <p class="program-example-note">Illustrative only, not a guaranteed quote. The actual offer depends on authenticity, condition, size, colourway, completeness, and demand. Marketplace prices are asking prices and may differ from final sale prices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">How to prepare a parcel</h2>
+            <p class="section-desc">Use these steps before sending anything to Gambit.</p>
+          </div>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3 class="pillar-title">1. Check and sort</h3>
+            <p class="pillar-text">Review the accepted-items list, check each piece for damage, and keep footwear pairs and matching accessories together.</p>
+          </article>
+          <article class="pillar-card">
+            <h3 class="pillar-title">2. Clean and pack</h3>
+            <p class="pillar-text">Make sure items are clean and fully dry. Fold clothing neatly and pack it securely so it stays protected in transit.</p>
+          </article>
+          <article class="pillar-card">
+            <h3 class="pillar-title">3. Follow the sending instructions</h3>
+            <p class="pillar-text">Review the sending-process page for the information you would need before shipping. Do not mail a parcel without confirmed delivery instructions.</p>
+          </article>
+        </div>
+        <div class="program-cta-row">
+          <a href="./send-items.html" class="btn btn-outline btn-inverse">Continue to sending process</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-lockup">
+          <img src="./Media/Logo.png" alt="Gambit Logo" class="footer-logo" />
+          <span class="footer-wordmark">GAMBIT</span>
+        </div>
+        <p class="footer-tagline">
+          Brand clothing store offering new releases alongside warehouse-inspected refurbished pieces at lower prices.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Pages</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./brands.html">Brands</a></li>
+          <li><a href="./catalog.html">Catalog</a></li>
+          <li><a href="./refurbish.html">Sell to Gambit</a></li>
+          <li><a href="./about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Popular Brands</h4>
+        <ul class="footer-links">
+          <li><a href="./catalog.html?brand=Nike">Nike</a></li>
+          <li><a href="./catalog.html?brand=Dior">Dior</a></li>
+          <li><a href="./catalog.html?brand=Gucci">Gucci</a></li>
+          <li><a href="./catalog.html?brand=Rolex">Rolex</a></li>
+          <li><a href="./brands.html">View all 40 brands</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Saved Items Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="saved-drawer" hidden>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Saved Items">
+      <div class="drawer-header">
+        <div>
+          <h3 class="drawer-title">Saved Items</h3>
+          <p class="muted-text">Items you bookmarked while browsing</p>
+        </div>
+        <button type="button" class="icon-btn" id="saved-close-btn" aria-label="Close saved items">&times;</button>
+      </div>
+      <div class="drawer-items" id="saved-items"></div>
+      <div class="drawer-footer">
+        <div class="drawer-total">
+          <span class="filter-label">Estimated Total</span>
+          <span class="drawer-total-price" id="saved-total">&euro;0</span>
+        </div>
+        <button type="button" class="btn btn-outline btn-full" id="saved-clear-btn">Clear Saved Items</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./db/catalog.js"></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

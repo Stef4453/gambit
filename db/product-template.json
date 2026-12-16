@@ -1,0 +1,43 @@
+{
+  "id": "example-hoodie",
+  "brand": "Example Label",
+  "title": "Example Cotton Hoodie",
+  "category": "Jackets",
+  "gender": "Unisex",
+  "featured": false,
+  "refurbishable": true,
+  "defaultCondition": "brandNew",
+  "defaultQuality": "Like New",
+  "prices": {
+    "brandNew": 90,
+    "refurbished": {
+      "Good": 45,
+      "Great": 60,
+      "Like New": 75
+    }
+  },
+  "description": "A short description shown on the product page.",
+  "fabric": "100% cotton",
+  "warehouseCheck": "Describe what is checked before resale.",
+  "colors": [
+    {
+      "name": "Black",
+      "hex": "#202020",
+      "images": {
+        "front": "./Media/products/example-black-front.jpg",
+        "back": "./Media/products/example-black-back.jpg"
+      }
+    }
+  ],
+  "sizes": ["S", "M", "L"],
+  "inventory": {
+    "brandNew": {
+      "Black": { "S": 2, "M": 4, "L": 1 }
+    },
+    "refurbished": {
+      "Good": { "Black": { "S": 1, "M": 0, "L": 0 } },
+      "Great": { "Black": { "S": 0, "M": 1, "L": 0 } },
+      "Like New": { "Black": { "S": 0, "M": 0, "L": 1 } }
+    }
+  }
+}
